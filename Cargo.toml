@@ -1,7 +1,7 @@
 [package]
 name = "viper-ped-shared-assets"
 description = "Share Jason and Lucia's wallet cash, bank balance, weapons & ammo, health/armor/stats, and last vehicle when playing as a pedestrian."
-version = "0.1.3"
+version = "0.1.4"
 edition = "2021"
 license = "GPL-3.0-or-later"
 publish = false
@@ -13,7 +13,7 @@ name = "viper_ped_shared_assets"
 crate-type = ["cdylib"]
 
 [dependencies]
-viper = { git = "https://github.com/viper-community/viper", rev = "aa18256e3c71914611f2b8a10b905bcfebcb8126" }
+viper = { git = "https://github.com/viper-community/viper", rev = "707533a13b7d2d2ee6480016134fae0493773d65" }
 
 [profile.dev]
 panic = "abort"
