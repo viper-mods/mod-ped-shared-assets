@@ -1,0 +1,7 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "ped-shared-assets"
+dll = "viper_ped_shared_assets.dll"
+name = "Ped Shared Assets (Money, Weapons & Vehicles)"
+description = "Keep access to Jason & Lucia's wallet cash, bank balance, owned weapons & ammo, stats/armor, and saved personal vehicle when playing as any pedestrian (via Character Swap or Appearance Menu)! Features live bidirectional cash/bank sync, automatic weapon & ammo mirroring, and a Summon Last Protagonist Vehicle action."
+license = "GPL-3.0-or-later"
+abi = 2
